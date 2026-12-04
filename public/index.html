@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de Citación</title>
+<link rel="stylesheet" href="vendor/panel.css">
+<link rel="stylesheet" href="vendor/extras.css">
+<style>
+:root { --bg: #f1f5f9; --fg: #0f172a; color-scheme: light; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 14px; }
+#app { min-height: 100%; }
+.cargando-inicial { display: flex; align-items: center; justify-content: center; min-height: 300px; color: #475569; font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { .animate-pulse, .animate-spin, .cit-titila { animation: none !important; } }
+</style>
+</head>
+<body>
+<div id="app"><div class="cargando-inicial">Cargando el panel…</div></div>
+<script src="vendor/react.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

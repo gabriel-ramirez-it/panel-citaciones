@@ -1,0 +1,13 @@
+datos
+logs
+panel.env
+*.env
+fuente
+servicio
+original
+canal
+tests
+docs
+.verificacion
+node_modules
+.git

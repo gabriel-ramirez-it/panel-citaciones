@@ -1,0 +1,33 @@
+{
+  "name": "panel-citacion",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Panel de Citación - Operaciones",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=panel.env server.js",
+    "build": "node fuente/build.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"tests/*.test.js\"",
+    "verificar": "npm run lint && npm run tipos && npm run build && npm test",
+    "usuarios": "node --env-file-if-exists=panel.env servidor/usuarios-cli.js",
+    "demo": "node --disable-warning=ExperimentalWarning --env-file-if-exists=panel.env herramientas/demo.mjs",
+    "git": "node herramientas/git.mjs",
+    "lint": "eslint .",
+    "motor:esperado": "node herramientas/motor-esperado.mjs",
+    "datos:anonimos": "node --disable-warning=ExperimentalWarning herramientas/anonimizar-datos.mjs",
+    "tipos": "tsc -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "esbuild": "0.24.2",
+    "eslint": "9.39.5",
+    "eslint-plugin-react": "7.37.5",
+    "globals": "16.5.0",
+    "isomorphic-git": "1.44.7",
+    "typescript": "5.9.3"
+  }
+}

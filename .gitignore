@@ -1,0 +1,14 @@
+# Datos reales, configuración con claves y registros: NUNCA al repositorio
+datos/
+logs/
+panel.env
+*.env
+original/
+canal/claves/
+canal/versiones/
+canal/kits/
+
+# Generados
+node_modules/
+.verificacion/
+*.tmp
